@@ -1,11 +1,11 @@
 {
   "ads": {
-    "app_id": "ca-app-pub-3940256099942544~3347511713",
-    "app_open": "ca-app-pub-3940256099942544/9257395923",
-    "banner": "ca-app-pub-3940256099942544/6300978111",
-    "interstitial": "ca-app-pub-3940256099942544/1033173712",
-    "rewarded": "ca-app-pub-3940256099942544/5224354917",
-    "native": "ca-app-pub-3940256099942544/2247696110"
+    "app_id": "ca-app-pub-6335103216414556~3399089387",
+    "app_open": "ca-app-pub-7152831960123369/1123936050",
+    "banner": "ca-app-pub-7152831960123369/8392051980",
+    "interstitial": "ca-app-pub-6335103216414556/4614946391",
+    "rewarded": "ca-app-pub-6335103216414556/6647725473",
+    "native": "ca-app-pub-6335103216414556/9409620187"
   },
   "settings": {
     "interstitial_interval": 1,
